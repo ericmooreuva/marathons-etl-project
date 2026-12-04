@@ -22,6 +22,16 @@ Run without building, from repo:
 docker run --rm -v "$PWD/output":/app/output ghcr.io/ericmooreuva/marathons-etl-project:1.0.0
 '''
 
+With MySQL: copy `.env.example` to `.env`, fill in your values, then
+
+'''bash
+source .env
+docker run --rm -e DBHOST -e DBUSER -e DBPASS -e DBNAME \
+  -v "$PWD/data":/app/data:ro -v "$PWD/output":/app/output marathons-etl-project:1.0.0
+'''
+
+The run also loads the cleaned finishers into the `marathon_finishers` table. Evidence: `evidence/mysql-count.txt`.
+
 The test prints "All checks passed" and exits with nonzero result if any test fails.
 
 ## Config
