@@ -1,0 +1,5 @@
+Tables_in_zqu3wh_mock
+marathon_finishers
+mock
+COUNT(*)	SUM(is_bq)
+239	25.0
