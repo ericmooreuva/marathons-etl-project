@@ -1,1 +1,31 @@
 # marathons-etl-project
+
+An ETL pipeline in Docker that cleans US marathon results from 2000-2019), adds groups (pace and age), combines race details and the Boston qualifying standard for each marathon, highlights BQ standards, and saves the results in a csv file. Runs on a small ,fixed sample located in the data/ directory.
+
+![Architecture](assets/architecture.ong)
+
+## Data Source
+
+- "data/marathon_results.csv": 244 row sample of [Marathon Data 2000-2019](https://zenodo.org/records/6959864) (Albrecht, Ring-Jarvi & Hammerling, CC BY 4.0), by scripts/make_sample.py
+- "data/marathons.csv": city, state, and month
+- "data/bq_standards.csv": Boston qualifying standards from [Wikipedia](https://en.wikipedia.org/wiki/Boston_Marathon_Qualifying_Standards), by scripts/make_bq_standards.py
+
+## Build, Run, Test
+'''bash
+  docker build -t marathons-etl-project:1.0.0 .
+  docker run --rm -v "$PWD/data":/app/data:ro -v "$PWD/output":/app/output marathons-etl-project:1.0.0
+  docker run --rm --entrypoint python marathons-etl-project:1.0.0 tests/check_pipeline.py
+'''  
+
+The test prints "All checks passed" and exits with nonzero result if any test fails.
+
+## Config
+No config is needed for sample. Optional MySQL loads from env variables
+
+## Output
+Results are in output/ on host and remain there after container exits.
+
+## Credits
+
+- Data: L. Albrecht, R. Ring-Jarvi, D. Hammerling, *Marathon Data 2000-2019*, Zenodo, doi:10.5281/zenodo.6959864, CC BY 4.0. BQ standards: Wikipedia.
+- Code: Eric Moore, MIT License
