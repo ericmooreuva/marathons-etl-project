@@ -40,6 +40,11 @@ No config is needed for sample. Optional MySQL loads from env variables. copy .e
 ## Output
 Results are in output/ on host and remain there after container exits. finishers.csv, race_summary.csv, pace_by_year_sex.csv, run_metrics.csv. An example of an expected result for sample data is in expected_output/.
 
+## Extra Credit
+- **GHCR image:** `ghcr.io/ericmooreuva/marathons-etl-project:1.0.0` with a no-build `docker run` command above. Evidence: `evidence/ghcr-image.txt`
+- **Run metrics:** records read, rejected (by reason), written, and elapsed time are printed and saved to `output/run_metrics.csv`
+- **Database load:** finishers loaded into MySQL with credentials from environment variables, see `.env.example`. Evidence: `evidence/mysql-count.txt`
+
 ## Credits
 
 - Data: L. Albrecht, R. Ring-Jarvi, D. Hammerling, *Marathon Data 2000-2019*, Zenodo, doi:10.5281/zenodo.6959864, CC BY 4.0. BQ standards: Wikipedia.
