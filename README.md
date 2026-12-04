@@ -17,6 +17,11 @@ An ETL pipeline in Docker that cleans US marathon results from 2000-2019), adds 
   docker run --rm --entrypoint python marathons-etl-project:1.0.0 tests/check_pipeline.py
 '''  
 
+Run without building, from repo:
+'''bash
+docker run --rm -v "$PWD/output":/app/output ghcr.io/ericmooreuva/marathons-etl-project:1.0.0
+'''
+
 The test prints "All checks passed" and exits with nonzero result if any test fails.
 
 ## Config
