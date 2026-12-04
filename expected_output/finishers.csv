@@ -1,0 +1,240 @@
+name,sex,age,gun_time,place,net_minutes,year,marathon,pace_min_per_mile,finish_hours,gun_minutes,start_delay_minutes,age_group,race_name,city,state,month,bq_era,standard_minutes,grace_minutes,is_bq
+DENNIS R. EARLY,M,45.0,,89.0,179.03333333333333,2001,California_International,6.83,2.984,,,45-49,California International Marathon,Sacramento,CA,12,1990-2002,205.0,0.9833,1.0
+HEATHER CABRAL,F,0.0,,2023.0,286.55,2001,California_International,10.93,4.776,,,,California International Marathon,Sacramento,CA,12,1990-2002,,,
+JEFF DANIELSON,M,44.0,,234.0,197.38333333333335,2001,California_International,7.53,3.29,,,40-44,California International Marathon,Sacramento,CA,12,1990-2002,200.0,0.9833,1.0
+CHRIS L. LEWIS,M,40.0,,174.0,190.7,2001,California_International,7.27,3.178,,,40-44,California International Marathon,Sacramento,CA,12,1990-2002,200.0,0.9833,1.0
+CHRIS SKAIFE,M,46.0,,175.0,190.71666666666664,2001,California_International,7.27,3.179,,,45-49,California International Marathon,Sacramento,CA,12,1990-2002,205.0,0.9833,1.0
+LARRY REHBERG,M,41.0,,2060.0,288.66666666666663,2001,California_International,11.01,4.811,,,40-44,California International Marathon,Sacramento,CA,12,1990-2002,200.0,0.9833,0.0
+EILEEN D. GARCIA,F,37.0,,2190.0,296.58333333333337,2001,California_International,11.31,4.943,,,35-39,California International Marathon,Sacramento,CA,12,1990-2002,225.0,0.9833,0.0
+Arthur Olson,M,31.0,5:23:58,24880.0,311.6333333333333,2001,Chicago,11.89,5.194,323.97,12.34,18-34,Chicago Marathon,Chicago,IL,10,1990-2002,190.0,0.9833,0.0
+Lazaros Kokoras,M,35.0,3:55:09,6411.0,224.31666666666666,2001,Chicago,8.56,3.739,235.15,10.83,35-39,Chicago Marathon,Chicago,IL,10,1990-2002,195.0,0.9833,0.0
+Rebecca Hendricks,F,31.0,4:02:55,8627.0,233.61666666666667,2001,Chicago,8.91,3.894,242.92,9.3,18-34,Chicago Marathon,Chicago,IL,10,1990-2002,220.0,0.9833,0.0
+Joseph Potaczek,M,28.0,5:33:13,26195.0,326.6666666666667,2001,Chicago,12.46,5.444,333.22,6.55,18-34,Chicago Marathon,Chicago,IL,10,1990-2002,190.0,0.9833,0.0
+Michael Flynn,M,35.0,4:29:50,15191.0,260.3666666666667,2001,Chicago,9.93,4.339,269.83,9.46,35-39,Chicago Marathon,Chicago,IL,10,1990-2002,195.0,0.9833,0.0
+Shayne Rosko,F,27.0,4:15:44,13245.0,252.28333333333333,2001,Chicago,9.62,4.205,255.73,3.45,18-34,Chicago Marathon,Chicago,IL,10,1990-2002,220.0,0.9833,0.0
+Glenn Merz,M,38.0,3:25:05,2918.0,204.58333333333334,2001,Chicago,7.8,3.41,205.08,0.5,35-39,Chicago Marathon,Chicago,IL,10,1990-2002,195.0,0.9833,0.0
+Charlotte Ward,F,23.0,4:47:23,18354.0,273.23333333333335,2001,Chicago,10.42,4.554,287.38,14.15,18-34,Chicago Marathon,Chicago,IL,10,1990-2002,220.0,0.9833,0.0
+THEODORE SMITH,M,30.0,3:29:06,688.0,208.75000000000003,2001,Grandmas,7.96,3.479,209.1,0.35,18-34,Grandma's Marathon,Duluth,MN,6,1990-2002,190.0,0.9833,0.0
+ELAINE MILLER,F,54.0,4:39:09,4439.0,273.75,2001,Grandmas,10.44,4.562,279.15,5.4,50-54,Grandma's Marathon,Duluth,MN,6,1990-2002,240.0,0.9833,0.0
+JOAN STANTON,F,24.0,4:16:11,3117.0,250.41666666666666,2001,Grandmas,9.55,4.174,256.18,5.76,18-34,Grandma's Marathon,Duluth,MN,6,1990-2002,220.0,0.9833,0.0
+PAUL MILLER,M,34.0,4:46:09,4791.0,281.03333333333336,2001,Grandmas,10.72,4.684,286.15,5.12,18-34,Grandma's Marathon,Duluth,MN,6,1990-2002,190.0,0.9833,0.0
+JIM EHASZ,M,48.0,3:52:54,1735.0,232.15,2001,Grandmas,8.85,3.869,232.9,0.75,45-49,Grandma's Marathon,Duluth,MN,6,1990-2002,205.0,0.9833,0.0
+ROBERT MONSON,M,30.0,4:25:57,3738.0,262.75,2001,Grandmas,10.02,4.379,265.95,3.2,18-34,Grandma's Marathon,Duluth,MN,6,1990-2002,190.0,0.9833,0.0
+ED JOHNSON,M,62.0,4:52:09,5030.0,289.7333333333333,2001,Grandmas,11.05,4.829,292.15,2.42,60-64,Grandma's Marathon,Duluth,MN,6,1990-2002,220.0,0.9833,0.0
+JODI WEYRAUCH,F,40.0,3:39:47,1103.0,218.86666666666665,2001,Grandmas,8.35,3.648,219.78,0.91,40-44,Grandma's Marathon,Duluth,MN,6,1990-2002,230.0,0.9833,1.0
+Masaaki Taga,M,62.0,7:05:54,15587.0,416.93333333333334,2001,Honolulu,15.9,6.949,425.9,8.97,60-64,Honolulu Marathon,Honolulu,HI,12,1990-2002,220.0,0.9833,0.0
+Brent Miyamoto,M,48.0,4:21:34,2971.0,260.05,2001,Honolulu,9.92,4.334,261.57,1.52,45-49,Honolulu Marathon,Honolulu,HI,12,1990-2002,205.0,0.9833,0.0
+Keita Shimizu,M,25.0,5:42:49,9668.0,335.01666666666665,2001,Honolulu,12.78,5.584,342.82,7.8,18-34,Honolulu Marathon,Honolulu,HI,12,1990-2002,190.0,0.9833,0.0
+Andrew S. Stavrianou,M,47.0,5:10:29,7345.0,309.75,2001,Honolulu,11.81,5.162,310.48,0.73,45-49,Honolulu Marathon,Honolulu,HI,12,1990-2002,205.0,0.9833,0.0
+Makoto Moriizumi,M,61.0,5:29:21,8595.0,323.46666666666664,2001,Honolulu,12.34,5.391,329.35,5.88,60-64,Honolulu Marathon,Honolulu,HI,12,1990-2002,220.0,0.9833,0.0
+David Stilwell,M,39.0,3:27:46,414.0,205.83333333333334,2001,Honolulu,7.85,3.431,207.77,1.94,35-39,Honolulu Marathon,Honolulu,HI,12,1990-2002,195.0,0.9833,0.0
+Keiko Naruse,F,49.0,8:41:48,18378.0,505.7333333333333,2001,Honolulu,19.29,8.429,521.8,16.07,45-49,Honolulu Marathon,Honolulu,HI,12,1990-2002,235.0,0.9833,0.0
+Hajime Matsubara,M,34.0,5:37:42,8765.0,325.35,2001,Honolulu,12.41,5.422,337.7,12.35,18-34,Honolulu Marathon,Honolulu,HI,12,1990-2002,190.0,0.9833,0.0
+Su Joffrion,F,47.0,4:16:31,1719.0,256.0,2001,Houston,9.76,4.267,256.52,0.52,45-49,Houston Marathon,Houston,TX,1,1990-2002,235.0,0.9833,0.0
+Jennifer White,F,48.0,4:57:46,3182.0,296.78333333333336,2001,Houston,11.32,4.946,297.77,0.99,45-49,Houston Marathon,Houston,TX,1,1990-2002,235.0,0.9833,0.0
+William Marko,M,41.0,4:58:43,3221.0,296.78333333333336,2001,Houston,11.32,4.946,298.72,1.94,40-44,Houston Marathon,Houston,TX,1,1990-2002,200.0,0.9833,0.0
+Paul Szostak,M,39.0,3:54:12,972.0,230.1833333333333,2001,Houston,8.78,3.836,234.2,4.02,35-39,Houston Marathon,Houston,TX,1,1990-2002,195.0,0.9833,0.0
+Donald Peterson,M,39.0,4:14:51,1657.0,253.70000000000002,2001,Houston,9.68,4.228,254.85,1.15,35-39,Houston Marathon,Houston,TX,1,1990-2002,195.0,0.9833,0.0
+Francisco Cordero,M,46.0,4:33:39,2366.0,273.2,2001,Houston,10.42,4.553,273.65,0.45,45-49,Houston Marathon,Houston,TX,1,1990-2002,205.0,0.9833,0.0
+Eric Onishi,M,30.0,4:45:45,2768.0,284.93333333333334,2001,Houston,10.87,4.749,285.75,0.82,18-34,Houston Marathon,Houston,TX,1,1990-2002,190.0,0.9833,0.0
+David Holloway,M,48.0,4:35:31,2445.0,274.9666666666667,2001,Houston,10.49,4.583,275.52,0.55,45-49,Houston Marathon,Houston,TX,1,1990-2002,205.0,0.9833,0.0
+Gerry Brion,M,51.0,5:31:20,9339.0,330.0166666666667,2001,LA,12.59,5.5,331.33,1.31,50-54,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,210.0,0.9833,0.0
+Stuart Kaplan,M,42.0,7:53:51,15310.0,467.26666666666665,2001,LA,17.82,7.788,473.85,6.58,40-44,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,200.0,0.9833,0.0
+Ganesa Pandian,M,57.0,5:48:54,10364.0,345.3833333333333,2001,LA,13.17,5.756,348.9,3.52,55-59,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,215.0,0.9833,0.0
+Cookie Avvampato,F,52.0,7:52:32,15356.0,469.55,2001,LA,17.91,7.826,472.53,2.98,50-54,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,240.0,0.9833,0.0
+Jan Saiget,F,38.0,5:14:04,7795.0,310.23333333333335,2001,LA,11.83,5.171,314.07,3.84,35-39,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,225.0,0.9833,0.0
+Dustin Wesner,M,27.0,4:41:22,5143.0,279.55,2001,LA,10.66,4.659,281.37,1.82,18-34,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,190.0,0.9833,0.0
+Ryohei Mutai,M,50.0,4:16:44,2664.0,249.15,2001,LA,9.5,4.152,256.73,7.58,50-54,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,210.0,0.9833,0.0
+Mark Santoro,M,43.0,4:12:02,2756.0,250.5,2001,LA,9.55,4.175,252.03,1.53,40-44,Los Angeles Marathon,Los Angeles,CA,3,1990-2002,200.0,0.9833,0.0
+Friedrich Josellis,M,35.0,5:37:55,11569.0,322.95,2001,MarineCorps,12.32,5.382,337.92,14.97,35-39,Marine Corps Marathon,Arlington,VA,10,1990-2002,195.0,0.9833,0.0
+John Gee,M,26.0,4:59:19,8598.0,288.29999999999995,2001,MarineCorps,11.0,4.805,299.32,11.02,18-34,Marine Corps Marathon,Arlington,VA,10,1990-2002,190.0,0.9833,0.0
+Curtis Ross,M,40.0,5:26:42,10409.0,306.4666666666667,2001,MarineCorps,11.69,5.108,326.7,20.23,40-44,Marine Corps Marathon,Arlington,VA,10,1990-2002,200.0,0.9833,0.0
+Steve Moltere,M,47.0,4:47:56,7340.0,276.91666666666663,2001,MarineCorps,10.56,4.615,287.93,11.01,45-49,Marine Corps Marathon,Arlington,VA,10,1990-2002,205.0,0.9833,0.0
+Klaus-Dieter Krasel,M,60.0,4:48:52,8393.0,286.4666666666667,2001,MarineCorps,10.93,4.774,288.87,2.4,60-64,Marine Corps Marathon,Arlington,VA,10,1990-2002,220.0,0.9833,0.0
+Mark Spann,M,45.0,4:30:07,6148.0,266.46666666666664,2001,MarineCorps,10.16,4.441,270.12,3.65,45-49,Marine Corps Marathon,Arlington,VA,10,1990-2002,205.0,0.9833,0.0
+Tracey  Johnston,F,30.0,6:37:58,13960.0,385.8,2001,MarineCorps,14.71,6.43,397.97,12.17,18-34,Marine Corps Marathon,Arlington,VA,10,1990-2002,220.0,0.9833,0.0
+Dolly Misra,F,34.0,6:23:48,13386.0,360.81666666666666,2001,MarineCorps,13.76,6.014,383.8,22.98,18-34,Marine Corps Marathon,Arlington,VA,10,1990-2002,220.0,0.9833,0.0
+Junko Masuda,F,56.0,5:32:27,21178.0,324.48333333333335,2001,NYC,12.38,5.408,332.45,7.97,55-59,New York City Marathon,New York,NY,11,1990-2002,245.0,0.9833,0.0
+Derek Boucher,M,22.0,3:25:16,2032.0,204.41666666666669,2001,NYC,7.8,3.407,205.27,0.85,18-34,New York City Marathon,New York,NY,11,1990-2002,190.0,0.9833,0.0
+John Aretakis,M,41.0,3:58:07,6726.0,237.61666666666667,2001,NYC,9.06,3.96,238.12,0.5,40-44,New York City Marathon,New York,NY,11,1990-2002,200.0,0.9833,0.0
+Heberto Limas-Villers,M,33.0,5:11:40,19545.0,306.31666666666666,2001,NYC,11.68,5.105,311.67,5.35,18-34,New York City Marathon,New York,NY,11,1990-2002,190.0,0.9833,0.0
+Jonathan Bone,M,44.0,4:15:02,9852.0,252.11666666666665,2001,NYC,9.62,4.202,255.03,2.91,40-44,New York City Marathon,New York,NY,11,1990-2002,200.0,0.9833,0.0
+Gordon Holmes,M,32.0,2:56:48,459.0,176.56666666666666,2001,NYC,6.73,2.943,176.8,0.23,18-34,New York City Marathon,New York,NY,11,1990-2002,190.0,0.9833,1.0
+Robert Hutton,M,49.0,3:45:35,4497.0,223.41666666666669,2001,NYC,8.52,3.724,225.58,2.16,45-49,New York City Marathon,New York,NY,11,1990-2002,205.0,0.9833,0.0
+Stef Jacob,M,32.0,3:28:57,2451.0,208.95000000000002,2001,NYC,7.97,3.483,208.95,-0.0,18-34,New York City Marathon,New York,NY,11,1990-2002,190.0,0.9833,0.0
+Marty Weis,M,39.0,3:27:36,668.0,206.28333333333333,2001,Philadelphia,7.87,3.438,207.6,1.32,35-39,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,195.0,0.9833,0.0
+Gretchen Mroczkowski,F,35.0,4:23:38,2698.0,262.03333333333336,2001,Philadelphia,9.99,4.367,263.63,1.6,35-39,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,225.0,0.9833,0.0
+Tony Kovatch,M,50.0,4:25:55,2720.0,262.7666666666667,2001,Philadelphia,10.02,4.379,265.92,3.15,50-54,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,210.0,0.9833,0.0
+Jim Sonneborn,M,41.0,3:31:03,789.0,209.68333333333334,2001,Philadelphia,8.0,3.495,211.05,1.37,40-44,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,200.0,0.9833,0.0
+Ann Trabachino,F,36.0,4:36:18,3086.0,274.90000000000003,2001,Philadelphia,10.48,4.582,276.3,1.4,35-39,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,225.0,0.9833,0.0
+Beth Degner,F,19.0,4:21:45,2607.0,259.53333333333336,2001,Philadelphia,9.9,4.326,261.75,2.22,18-34,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,220.0,0.9833,0.0
+Joseph De Flora,M,34.0,5:18:15,3731.0,317.33333333333337,2001,Philadelphia,12.1,5.289,318.25,0.92,18-34,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,190.0,0.9833,0.0
+Allen Supowitz,M,45.0,5:02:45,3591.0,300.7833333333333,2001,Philadelphia,11.47,5.013,302.75,1.97,45-49,Philadelphia Marathon,Philadelphia,PA,11,1990-2002,205.0,0.9833,0.0
+Sheila Dillon,F,29.0,4:33:01,4087.0,271.35,2001,Twin_Cities,10.35,4.522,273.02,1.67,18-34,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,220.0,0.9833,0.0
+Laurie Voshage Fischer,F,35.0,5:35:14,6050.0,329.03333333333336,2001,Twin_Cities,12.55,5.484,335.23,6.2,35-39,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,225.0,0.9833,0.0
+Charles Lundin,M,33.0,3:20:29,493.0,200.25,2001,Twin_Cities,7.64,3.338,200.48,0.23,18-34,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,190.0,0.9833,0.0
+Rhoda Fukushima,F,40.0,4:08:47,2709.0,247.86666666666667,2001,Twin_Cities,9.45,4.131,248.78,0.91,40-44,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,230.0,0.9833,0.0
+Kate Lewis,F,33.0,5:08:14,5544.0,302.5333333333333,2001,Twin_Cities,11.54,5.042,308.23,5.7,18-34,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,220.0,0.9833,0.0
+Joseph Green,M,46.0,4:38:38,4366.0,278.51666666666665,2001,Twin_Cities,10.62,4.642,278.63,0.11,45-49,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,205.0,0.9833,0.0
+Tim Whisler,M,47.0,4:34:27,4163.0,273.53333333333336,2001,Twin_Cities,10.43,4.559,274.45,0.92,45-49,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,205.0,0.9833,0.0
+Penny Madvig,F,45.0,3:28:58,766.0,207.11666666666665,2001,Twin_Cities,7.9,3.452,208.97,1.85,45-49,Twin Cities Marathon,Saint Paul,MN,10,1990-2002,235.0,0.9833,1.0
+Cathy Tische,F,44.0,4:08:12,2594.0,245.86666666666667,2010,California_International,9.38,4.098,248.2,2.33,40-44,California International Marathon,Sacramento,CA,12,2003-2012,230.0,0.9833,0.0
+Mick McGee,M,40.0,4:29:05,3502.0,267.65,2010,California_International,10.21,4.461,269.08,1.43,40-44,California International Marathon,Sacramento,CA,12,2003-2012,200.0,0.9833,0.0
+Ryan Evans,M,25.0,3:53:35,1894.0,232.58333333333334,2010,California_International,8.87,3.876,233.58,1.0,18-34,California International Marathon,Sacramento,CA,12,2003-2012,190.0,0.9833,0.0
+Jenni Johnson,F,30.0,2:55:51,216.0,175.83333333333334,2010,California_International,6.71,2.931,175.85,0.02,18-34,California International Marathon,Sacramento,CA,12,2003-2012,220.0,0.9833,1.0
+Stephen Goodrich,M,58.0,4:06:17,2513.0,245.26666666666665,2010,California_International,9.35,4.088,246.28,1.01,55-59,California International Marathon,Sacramento,CA,12,2003-2012,225.0,0.9833,0.0
+Gina Cibuzar,F,31.0,4:15:56,2931.0,255.45000000000002,2010,California_International,9.74,4.258,255.93,0.48,18-34,California International Marathon,Sacramento,CA,12,2003-2012,220.0,0.9833,0.0
+Daniel Zitter,M,40.0,3:32:15,1048.0,211.26666666666665,2010,California_International,8.06,3.521,212.25,0.98,40-44,California International Marathon,Sacramento,CA,12,2003-2012,200.0,0.9833,0.0
+Donald Fritsche,M,48.0,4:49:56,4335.0,286.28333333333336,2010,California_International,10.92,4.771,289.93,3.65,45-49,California International Marathon,Sacramento,CA,12,2003-2012,210.0,0.9833,0.0
+Lalaine Byrd,F,28.0,,30516.0,342.7166666666667,2010,Chicago,13.07,5.712,,,18-34,Chicago Marathon,Chicago,IL,10,2003-2012,220.0,0.9833,0.0
+Robert Goldberg,M,43.0,,32732.0,360.6,2010,Chicago,13.75,6.01,,,40-44,Chicago Marathon,Chicago,IL,10,2003-2012,200.0,0.9833,0.0
+Paul Buret,M,55.0,,15427.0,270.1,2010,Chicago,10.3,4.502,,,55-59,Chicago Marathon,Chicago,IL,10,2003-2012,225.0,0.9833,0.0
+Christopher Harvey,M,30.0,,15464.0,270.23333333333335,2010,Chicago,10.31,4.504,,,18-34,Chicago Marathon,Chicago,IL,10,2003-2012,190.0,0.9833,0.0
+Erin Noonan,F,24.0,,32529.0,358.56666666666666,2010,Chicago,13.68,5.976,,,18-34,Chicago Marathon,Chicago,IL,10,2003-2012,220.0,0.9833,0.0
+Christine Portela,F,45.0,,18117.0,280.7,2010,Chicago,10.71,4.678,,,45-49,Chicago Marathon,Chicago,IL,10,2003-2012,240.0,0.9833,0.0
+Irina Mikitenko,F,38.0,,49.0,146.66666666666666,2010,Chicago,5.59,2.444,,,35-39,Chicago Marathon,Chicago,IL,10,2003-2012,225.0,0.9833,1.0
+Amanda Vollbrecht,F,28.0,,34306.0,379.45,2010,Chicago,14.47,6.324,,,18-34,Chicago Marathon,Chicago,IL,10,2003-2012,220.0,0.9833,0.0
+Aaron Stott,M,36.0,4:08:19,2049.0,245.46666666666667,2010,Grandmas,9.36,4.091,248.32,2.85,35-39,Grandma's Marathon,Duluth,MN,6,2003-2012,195.0,0.9833,0.0
+Eric Hullstrom,M,39.0,4:07:32,2019.0,242.65,2010,Grandmas,9.25,4.044,247.53,4.88,35-39,Grandma's Marathon,Duluth,MN,6,2003-2012,195.0,0.9833,0.0
+Andrea Olson,F,32.0,4:36:40,3336.0,273.06666666666666,2010,Grandmas,10.41,4.551,276.67,3.6,18-34,Grandma's Marathon,Duluth,MN,6,2003-2012,220.0,0.9833,0.0
+Timothy Helwig,M,51.0,4:36:05,3308.0,270.5833333333333,2010,Grandmas,10.32,4.51,276.08,5.5,50-54,Grandma's Marathon,Duluth,MN,6,2003-2012,215.0,0.9833,0.0
+Peter Everson,M,29.0,3:52:52,1336.0,230.79999999999998,2010,Grandmas,8.8,3.847,232.87,2.07,18-34,Grandma's Marathon,Duluth,MN,6,2003-2012,190.0,0.9833,0.0
+Teresa Lathem,F,43.0,6:51:41,5581.0,408.83333333333337,2010,Grandmas,15.59,6.814,411.68,2.85,40-44,Grandma's Marathon,Duluth,MN,6,2003-2012,230.0,0.9833,0.0
+Lorna Walters,F,52.0,4:40:00,3465.0,276.3,2010,Grandmas,10.54,4.605,280.0,3.7,50-54,Grandma's Marathon,Duluth,MN,6,2003-2012,245.0,0.9833,0.0
+Lee Langner,M,29.0,5:04:13,4369.0,300.06666666666666,2010,Grandmas,11.44,5.001,304.22,4.15,18-34,Grandma's Marathon,Duluth,MN,6,2003-2012,190.0,0.9833,0.0
+Bryan Heintschel,M,,,1480.0,241.29999999999998,2010,Honolulu,9.2,4.022,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Kazuyo Murao,F,,,18054.0,478.96666666666664,2010,Honolulu,18.27,7.983,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Yasuo Aoyama,M,,,5163.0,295.53333333333336,2010,Honolulu,11.27,4.926,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Brendan Donovan,M,,,2983.0,268.6166666666667,2010,Honolulu,10.25,4.477,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Ritsuko Tanaka,F,,,17587.0,466.78333333333336,2010,Honolulu,17.8,7.78,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Manaka Suzue,F,,,13819.0,397.59999999999997,2010,Honolulu,15.16,6.627,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Yukari Maruyama,F,,,18368.0,489.15,2010,Honolulu,18.66,8.152,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Shinichiro Tanabe,M,,,10318.0,352.93333333333334,2010,Honolulu,13.46,5.882,,,,Honolulu Marathon,Honolulu,HI,12,2003-2012,,,
+Michael Broderick,M,53.0,3:53:40,1362.0,231.23333333333332,2010,Houston,8.82,3.854,233.67,2.44,50-54,Houston Marathon,Houston,TX,1,2003-2012,215.0,0.9833,0.0
+Chris Toriggino,M,43.0,3:27:41,537.0,207.03333333333333,2010,Houston,7.9,3.451,207.68,0.65,40-44,Houston Marathon,Houston,TX,1,2003-2012,200.0,0.9833,0.0
+Walter Donovan,M,38.0,5:05:38,4786.0,303.71666666666664,2010,Houston,11.58,5.062,305.63,1.91,35-39,Houston Marathon,Houston,TX,1,2003-2012,195.0,0.9833,0.0
+Ryan Swartz,M,30.0,3:22:05,420.0,201.38333333333333,2010,Houston,7.68,3.356,202.08,0.7,18-34,Houston Marathon,Houston,TX,1,2003-2012,190.0,0.9833,0.0
+Vijan Patel,M,22.0,4:56:18,4374.0,294.1666666666667,2010,Houston,11.22,4.903,296.3,2.13,18-34,Houston Marathon,Houston,TX,1,2003-2012,190.0,0.9833,0.0
+Stephen Moore,M,44.0,3:45:29,1048.0,224.14999999999998,2010,Houston,8.55,3.736,225.48,1.33,40-44,Houston Marathon,Houston,TX,1,2003-2012,200.0,0.9833,0.0
+Valerie Villegas,F,30.0,5:38:49,5806.0,336.06666666666666,2010,Houston,12.82,5.601,338.82,2.75,18-34,Houston Marathon,Houston,TX,1,2003-2012,220.0,0.9833,0.0
+Nader Bayat,M,27.0,5:59:22,6224.0,356.56666666666666,2010,Houston,13.6,5.943,359.37,2.8,18-34,Houston Marathon,Houston,TX,1,2003-2012,190.0,0.9833,0.0
+Michael Ramirez,M,33.0,5:40:45,12786.0,330.5,2010,LA,12.61,5.508,340.75,10.25,18-34,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,190.0,0.9833,0.0
+Nicholas Casias,M,21.0,5:00:42,8788.0,296.65000000000003,2010,LA,11.31,4.944,300.7,4.05,18-34,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,190.0,0.9833,0.0
+Miguel Reyes,M,16.0,7:37:09,21183.0,453.25,2010,LA,17.29,7.554,457.15,3.9,14-17,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,,,
+Melissa Vasel,F,33.0,3:52:52,1691.0,228.06666666666666,2010,LA,8.7,3.801,232.87,4.8,18-34,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,220.0,0.9833,0.0
+Xavier Ortiz,M,16.0,6:11:11,15691.0,357.66666666666663,2010,LA,13.64,5.961,371.18,13.51,14-17,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,,,
+Jeff Houser,M,24.0,4:32:04,5672.0,270.98333333333335,2010,LA,10.34,4.516,272.07,1.09,18-34,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,190.0,0.9833,0.0
+Reynaldo Navarro,M,39.0,5:46:13,12702.0,329.98333333333335,2010,LA,12.59,5.5,346.22,16.24,35-39,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,195.0,0.9833,0.0
+Carol Carlos,F,20.0,4:54:34,8304.0,292.8333333333333,2010,LA,11.17,4.881,294.57,1.74,18-34,Los Angeles Marathon,Los Angeles,CA,3,2003-2012,220.0,0.9833,0.0
+JOHN HART,M,39.0,5:43:44,17374.0,328.53333333333336,2010,MarineCorps,12.53,5.476,343.73,15.2,35-39,Marine Corps Marathon,Arlington,VA,10,2003-2012,195.0,0.9833,0.0
+PETER SMYTH-HAMMOND,M,29.0,3:42:35,1605.0,215.16666666666669,2010,MarineCorps,8.21,3.586,222.58,7.41,18-34,Marine Corps Marathon,Arlington,VA,10,2003-2012,190.0,0.9833,0.0
+JAMES HUMPHREY,M,44.0,4:59:26,13699.0,297.73333333333335,2010,MarineCorps,11.36,4.962,299.43,1.7,40-44,Marine Corps Marathon,Arlington,VA,10,2003-2012,200.0,0.9833,0.0
+TORAMI WILLIAMS,M,52.0,4:42:31,10469.0,278.25,2010,MarineCorps,10.61,4.638,282.52,4.27,50-54,Marine Corps Marathon,Arlington,VA,10,2003-2012,215.0,0.9833,0.0
+JEAN WATSON,F,52.0,4:43:56,9781.0,273.8666666666667,2010,MarineCorps,10.45,4.564,283.93,10.06,50-54,Marine Corps Marathon,Arlington,VA,10,2003-2012,245.0,0.9833,0.0
+LOU KING,M,53.0,3:48:12,2613.0,225.63333333333333,2010,MarineCorps,8.61,3.761,228.2,2.57,50-54,Marine Corps Marathon,Arlington,VA,10,2003-2012,215.0,0.9833,0.0
+SAMUEL BROTHERS,M,41.0,6:19:22,19964.0,359.85,2010,MarineCorps,13.72,5.998,379.37,19.52,40-44,Marine Corps Marathon,Arlington,VA,10,2003-2012,200.0,0.9833,0.0
+DELIA FLORES,F,36.0,5:14:43,15282.0,309.3833333333333,2010,MarineCorps,11.8,5.156,314.72,5.34,35-39,Marine Corps Marathon,Arlington,VA,10,2003-2012,225.0,0.9833,0.0
+PASCALE SCHNEIDER,F,45.0,,25154.0,268.8,2010,NYC,10.25,4.48,,,45-49,New York City Marathon,New York,NY,11,2003-2012,240.0,0.9833,0.0
+CHRISTIAN PAULSEN,M,38.0,,23350.0,264.0833333333333,2010,NYC,10.07,4.401,,,35-39,New York City Marathon,New York,NY,11,2003-2012,195.0,0.9833,0.0
+FRANCESCO DI STASI,M,56.0,,26174.0,271.5833333333333,2010,NYC,10.36,4.526,,,55-59,New York City Marathon,New York,NY,11,2003-2012,225.0,0.9833,0.0
+CHARLES BIELER,M,35.0,,240.0,166.78333333333333,2010,NYC,6.36,2.78,,,35-39,New York City Marathon,New York,NY,11,2003-2012,195.0,0.9833,1.0
+STEPHEN FITZPATRICK,M,38.0,,10582.0,229.99999999999997,2010,NYC,8.77,3.833,,,35-39,New York City Marathon,New York,NY,11,2003-2012,195.0,0.9833,0.0
+CLAUDIO MONKEN,M,41.0,,25520.0,269.78333333333336,2010,NYC,10.29,4.496,,,40-44,New York City Marathon,New York,NY,11,2003-2012,200.0,0.9833,0.0
+JOHN PASH,M,40.0,,23390.0,264.2166666666667,2010,NYC,10.08,4.404,,,40-44,New York City Marathon,New York,NY,11,2003-2012,200.0,0.9833,0.0
+RAMON LUIS MIRALLES,M,46.0,,21991.0,260.43333333333334,2010,NYC,9.93,4.341,,,45-49,New York City Marathon,New York,NY,11,2003-2012,210.0,0.9833,0.0
+Jean-Pascal Beaupr+n++,M,50.0,3:14:44,668.0,194.35,2010,Philadelphia,7.41,3.239,194.73,0.38,50-54,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,215.0,0.9833,1.0
+William Przybyla,M,24.0,2:32:58,17.0,152.88333333333333,2010,Philadelphia,5.83,2.548,152.97,0.09,18-34,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,190.0,0.9833,1.0
+Jason Young,M,37.0,4:41:00,6696.0,279.34999999999997,2010,Philadelphia,10.65,4.656,281.0,1.65,35-39,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,195.0,0.9833,0.0
+Nicholas Penrose,M,26.0,3:14:56,680.0,194.68333333333334,2010,Philadelphia,7.43,3.245,194.93,0.25,18-34,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,190.0,0.9833,0.0
+Diane Amin,F,50.0,5:47:57,8642.0,346.7833333333333,2010,Philadelphia,13.23,5.78,347.95,1.17,50-54,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,245.0,0.9833,0.0
+Kevin Reedy,M,35.0,3:28:11,1254.0,207.63333333333335,2010,Philadelphia,7.92,3.461,208.18,0.55,35-39,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,195.0,0.9833,0.0
+joellen hasak,F,30.0,4:45:36,6962.0,284.18333333333334,2010,Philadelphia,10.84,4.736,285.6,1.42,18-34,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,220.0,0.9833,0.0
+Darryl Werkley,M,49.0,4:13:39,4762.0,251.29999999999998,2010,Philadelphia,9.58,4.188,253.65,2.35,45-49,Philadelphia Marathon,Philadelphia,PA,11,2003-2012,210.0,0.9833,0.0
+DAVID SIVANICH,M,28.0,,1708.0,220.01666666666668,2010,Twin_Cities,8.39,3.667,,,18-34,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,190.0,0.9833,0.0
+KEVIN TIMP,M,27.0,,138.0,169.11666666666667,2010,Twin_Cities,6.45,2.819,,,18-34,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,190.0,0.9833,1.0
+NANA AMOAKO,M,57.0,,3848.0,249.78333333333333,2010,Twin_Cities,9.53,4.163,,,55-59,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,225.0,0.9833,0.0
+CHRIS DRAZAN,M,49.0,,1481.0,216.65,2010,Twin_Cities,8.26,3.611,,,45-49,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,210.0,0.9833,0.0
+PATRICK MCDONALD,M,43.0,,669.0,199.08333333333334,2010,Twin_Cities,7.59,3.318,,,40-44,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,200.0,0.9833,1.0
+JILL LEVIN,F,34.0,,7345.0,314.06666666666666,2010,Twin_Cities,11.98,5.234,,,18-34,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,220.0,0.9833,0.0
+GLENN WENNINGER,M,52.0,,6863.0,298.3,2010,Twin_Cities,11.38,4.972,,,50-54,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,215.0,0.9833,0.0
+JESSICA HOLMSTROM,F,28.0,,7545.0,321.51666666666665,2010,Twin_Cities,12.26,5.359,,,18-34,Twin Cities Marathon,Saint Paul,MN,10,2003-2012,220.0,0.9833,0.0
+Javier Ramos,M,40.0,,6050.0,380.9666666666667,2019,California_International,14.53,6.349,,,40-44,California International Marathon,Sacramento,CA,12,2013-2019,195.0,0.0,0.0
+Lynn Pham,F,45.0,,5202.0,315.15,2019,California_International,12.02,5.252,,,45-49,California International Marathon,Sacramento,CA,12,2013-2019,235.0,0.0,0.0
+Kyle Bakx,M,31.0,,2482.0,236.78333333333336,2019,California_International,9.03,3.946,,,18-34,California International Marathon,Sacramento,CA,12,2013-2019,185.0,0.0,0.0
+Ashley Snyder,F,25.0,,1293.0,209.78333333333333,2019,California_International,8.0,3.496,,,18-34,California International Marathon,Sacramento,CA,12,2013-2019,215.0,0.0,1.0
+Julie Wagner,F,39.0,,5371.0,323.7,2019,California_International,12.35,5.395,,,35-39,California International Marathon,Sacramento,CA,12,2013-2019,220.0,0.0,0.0
+Eric Laurel,M,30.0,,329.0,178.9,2019,California_International,6.82,2.982,,,18-34,California International Marathon,Sacramento,CA,12,2013-2019,185.0,0.0,1.0
+Benjamin Ham,M,39.0,,2406.0,235.26666666666665,2019,California_International,8.97,3.921,,,35-39,California International Marathon,Sacramento,CA,12,2013-2019,190.0,0.0,0.0
+Camille Matonis,F,23.0,,299.0,177.66666666666666,2019,California_International,6.78,2.961,,,18-34,California International Marathon,Sacramento,CA,12,2013-2019,215.0,0.0,1.0
+Arun Singh,M,,,42602.0,366.53333333333336,2019,Chicago,13.98,6.109,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Brian Conneighton,M,,,24740.0,268.3666666666667,2019,Chicago,10.24,4.473,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Tucker Creger,M,,,1391.0,176.3,2019,Chicago,6.72,2.938,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Isabel Briseno Corrrea,F,,,4006.0,194.76666666666668,2019,Chicago,7.43,3.246,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Franziska Junker,F,,,25966.0,272.56666666666666,2019,Chicago,10.4,4.543,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Emma Towney,F,,,40778.0,348.93333333333334,2019,Chicago,13.31,5.816,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+William Booth,M,,,18105.0,245.33333333333331,2019,Chicago,9.36,4.089,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Marco Cerre',M,,,33491.0,302.65,2019,Chicago,11.54,5.044,,,,Chicago Marathon,Chicago,IL,10,2013-2019,,,
+Austin Miler,M,19.0,,4087.0,274.5,2019,Grandmas,10.47,4.575,,,18-34,Grandma's Marathon,Duluth,MN,6,2013-2019,185.0,0.0,0.0
+John O'Rourke,M,47.0,,6050.0,365.1333333333333,2019,Grandmas,13.93,6.086,,,45-49,Grandma's Marathon,Duluth,MN,6,2013-2019,205.0,0.0,0.0
+Ashley Witt,F,40.0,,493.0,178.98333333333332,2019,Grandmas,6.83,2.983,,,40-44,Grandma's Marathon,Duluth,MN,6,2013-2019,225.0,0.0,1.0
+Barbara McEwan,F,59.0,,2709.0,242.4333333333333,2019,Grandmas,9.25,4.041,,,55-59,Grandma's Marathon,Duluth,MN,6,2013-2019,250.0,0.0,1.0
+Bridget Sparlin,F,51.0,,5544.0,325.6333333333333,2019,Grandmas,12.42,5.427,,,50-54,Grandma's Marathon,Duluth,MN,6,2013-2019,240.0,0.0,0.0
+Eric Berg,M,45.0,,4366.0,281.85,2019,Grandmas,10.75,4.698,,,45-49,Grandma's Marathon,Duluth,MN,6,2013-2019,205.0,0.0,0.0
+Brittani Holmstrom,F,28.0,,4163.0,276.26666666666665,2019,Grandmas,10.54,4.604,,,18-34,Grandma's Marathon,Duluth,MN,6,2013-2019,215.0,0.0,0.0
+Andrew Bernstein,M,46.0,,766.0,194.11666666666667,2019,Grandmas,7.4,3.235,,,45-49,Grandma's Marathon,Duluth,MN,6,2013-2019,205.0,0.0,1.0
+Akiko Fukui,F,,,9878.0,388.56666666666666,2019,Honolulu,14.82,6.476,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Connor Wernecke,M,,,35.0,174.71666666666667,2019,Honolulu,6.66,2.912,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Lance Takahashi,M,,,15044.0,476.1166666666667,2019,Honolulu,18.16,7.935,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Hisaaki Ito,M,,,9235.0,379.31666666666666,2019,Honolulu,14.47,6.322,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Mayumi Hozumi,F,,,17332.0,547.2333333333333,2019,Honolulu,20.87,9.121,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Harumi Murakami,F,,,13467.0,445.78333333333336,2019,Honolulu,17.0,7.43,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Joseph Lyle Garcia,M,,,9182.0,378.3333333333333,2019,Honolulu,14.43,6.306,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Dustin Vickers,M,,,3471.0,295.3,2019,Honolulu,11.26,4.922,,,,Honolulu Marathon,Honolulu,HI,12,2013-2019,,,
+Orla O'Callaghan,F,,6:20:24,6313.0,343.73333333333335,2019,Houston,13.11,5.729,380.4,36.67,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Gonzalo Herrejon,M,,5:27:34,4985.0,299.23333333333335,2019,Houston,11.41,4.987,327.57,28.34,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Maria Oiboh,F,,5:19:44,4180.0,280.4,2019,Houston,10.69,4.673,319.73,39.33,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Sadie Marcum,F,,5:33:56,4760.0,294.28333333333336,2019,Houston,11.22,4.905,333.93,39.65,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Lilian Tista,F,,6:07:20,6214.0,339.4666666666667,2019,Houston,12.95,5.658,367.33,27.86,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Edward Young,M,,5:05:06,3982.0,276.23333333333335,2019,Houston,10.54,4.604,305.1,28.87,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Hayley Wood,F,,5:44:15,4829.0,295.9666666666667,2019,Houston,11.29,4.933,344.25,48.28,,Houston Marathon,Houston,TX,1,2013-2019,,,
+Jeff Sorrells,M,,4:58:28,4784.0,294.78333333333336,2019,Houston,11.24,4.913,298.47,3.69,,Houston Marathon,Houston,TX,1,2013-2019,,,
+KERI LAWSON,F,46.0,4:43:37,6335.0,281.75,2019,LA,10.75,4.696,283.62,1.87,45-49,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,235.0,0.0,0.0
+ROCIO VERDEJO,F,43.0,4:02:59,2785.0,241.06666666666663,2019,LA,9.19,4.018,242.98,1.91,40-44,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,225.0,0.0,0.0
+CARLOS AMADOR,M,40.0,3:56:46,1722.0,227.3,2019,LA,8.67,3.788,236.77,9.47,40-44,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,195.0,0.0,0.0
+ESTHER BARRERA,F,43.0,7:47:34,19328.0,457.40000000000003,2019,LA,17.45,7.623,467.57,10.17,40-44,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,225.0,0.0,0.0
+WILLIAM KEENER,M,44.0,3:40:55,905.0,210.68333333333334,2019,LA,8.04,3.511,220.92,10.24,40-44,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,195.0,0.0,0.0
+JOANMARIE SWANSON,F,22.0,5:23:13,8381.0,300.65,2019,LA,11.47,5.011,323.22,22.57,18-34,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,215.0,0.0,0.0
+ROSELYN KAKAI,F,38.0,6:10:47,14766.0,368.2,2019,LA,14.04,6.137,370.78,2.58,35-39,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,220.0,0.0,0.0
+AARON BARKER,M,33.0,5:53:45,11481.0,332.59999999999997,2019,LA,12.69,5.543,353.75,21.15,18-34,Los Angeles Marathon,Los Angeles,CA,3,2013-2019,185.0,0.0,0.0
+Michel Becker,M,,,63.0,179.21666666666667,2019,MarineCorps,6.84,2.987,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+Brad Matthews,M,,,2619.0,245.93333333333334,2019,MarineCorps,9.38,4.099,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+Bobby Hines,M,,,8286.0,297.5833333333333,2019,MarineCorps,11.35,4.96,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+Heidi L Kolvig,F,,,10823.0,318.3666666666667,2019,MarineCorps,12.14,5.306,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+David Kocs,M,,,12505.0,333.2,2019,MarineCorps,12.71,5.553,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+Helle S Falkman,F,,,2230.0,240.46666666666667,2019,MarineCorps,9.17,4.008,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+Jacquelyn Nance,F,,,5473.0,274.85,2019,MarineCorps,10.48,4.581,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+John Brendle,M,,,8819.0,301.56666666666666,2019,MarineCorps,11.5,5.026,,,,Marine Corps Marathon,Arlington,VA,10,2013-2019,,,
+David Troischt,M,52.0,,2965.0,192.88333333333333,2019,NYC,7.36,3.215,,,50-54,New York City Marathon,New York,NY,11,2013-2019,210.0,0.0,1.0
+Elizabeth Macasaet,F,43.0,,29601.0,276.75,2019,NYC,10.56,4.612,,,40-44,New York City Marathon,New York,NY,11,2013-2019,225.0,0.0,0.0
+Lauren Brown,F,40.0,,24678.0,263.9166666666667,2019,NYC,10.07,4.399,,,40-44,New York City Marathon,New York,NY,11,2013-2019,225.0,0.0,0.0
+Ruben Jr Medina,M,41.0,,53390.0,492.9,2019,NYC,18.8,8.215,,,40-44,New York City Marathon,New York,NY,11,2013-2019,195.0,0.0,0.0
+Tiffany Suwoto,F,23.0,,14116.0,236.38333333333333,2019,NYC,9.02,3.94,,,18-34,New York City Marathon,New York,NY,11,2013-2019,215.0,0.0,0.0
+Martin Stevens,M,45.0,,3997.0,199.61666666666667,2019,NYC,7.61,3.327,,,45-49,New York City Marathon,New York,NY,11,2013-2019,205.0,0.0,1.0
+Tsae Wu,F,42.0,,28637.0,274.05,2019,NYC,10.45,4.568,,,40-44,New York City Marathon,New York,NY,11,2013-2019,225.0,0.0,0.0
+Tyler Murphy,M,49.0,,45231.0,334.65,2019,NYC,12.76,5.578,,,45-49,New York City Marathon,New York,NY,11,2013-2019,205.0,0.0,0.0
+Farhana Bagum,F,22.0,5:18:06,8659.0,317.5,2019,Philadelphia,12.11,5.292,318.1,0.6,18-34,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,215.0,0.0,0.0
+Elizabeth Koffler,F,29.0,3:39:13,2208.0,218.70000000000002,2019,Philadelphia,8.34,3.645,219.22,0.52,18-34,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,215.0,0.0,0.0
+Kara Langan,F,45.0,5:25:49,8892.0,325.1666666666667,2019,Philadelphia,12.4,5.419,325.82,0.65,45-49,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,235.0,0.0,0.0
+Sandra Sheehy,F,55.0,3:50:39,3060.0,230.53333333333333,2019,Philadelphia,8.79,3.842,230.65,0.12,55-59,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,250.0,0.0,1.0
+John Kelly,M,32.0,3:13:15,785.0,193.15,2019,Philadelphia,7.37,3.219,193.25,0.1,18-34,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,185.0,0.0,0.0
+Mark Thompson,M,39.0,4:41:29,7046.0,281.03333333333336,2019,Philadelphia,10.72,4.684,281.48,0.45,35-39,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,190.0,0.0,0.0
+Ilhan Oh,M,56.0,3:07:51,585.0,187.83333333333334,2019,Philadelphia,7.16,3.131,187.85,0.02,55-59,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,220.0,0.0,1.0
+Ryan Wigginton,M,38.0,4:13:49,4992.0,253.25000000000003,2019,Philadelphia,9.66,4.221,253.82,0.57,35-39,Philadelphia Marathon,Philadelphia,PA,11,2013-2019,190.0,0.0,0.0
+Joanna Cheyka,F,48.0,,2214.0,239.13333333333333,2019,Twin_Cities,9.12,3.986,,,45-49,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,235.0,0.0,0.0
+Sara Thrasher,F,47.0,,1619.0,229.03333333333333,2019,Twin_Cities,8.74,3.817,,,45-49,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,235.0,0.0,1.0
+Heather Farrar,F,35.0,,6393.0,342.85,2019,Twin_Cities,13.08,5.714,,,35-39,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,220.0,0.0,0.0
+Andrew Dolan,M,29.0,,2575.0,245.66666666666669,2019,Twin_Cities,9.37,4.094,,,18-34,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,185.0,0.0,0.0
+Amy Cyr,F,44.0,,4552.0,283.78333333333336,2019,Twin_Cities,10.82,4.73,,,40-44,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,225.0,0.0,0.0
+Theresa McDonald,F,35.0,,1218.0,220.48333333333332,2019,Twin_Cities,8.41,3.675,,,35-39,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,220.0,0.0,0.0
+Kristina Pierpont,F,50.0,,6309.0,339.53333333333336,2019,Twin_Cities,12.95,5.659,,,50-54,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,240.0,0.0,0.0
+Dan Courneya,M,56.0,,3109.0,256.2,2019,Twin_Cities,9.77,4.27,,,55-59,Twin Cities Marathon,Saint Paul,MN,10,2013-2019,220.0,0.0,0.0

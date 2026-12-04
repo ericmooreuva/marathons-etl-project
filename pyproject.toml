@@ -1,0 +1,11 @@
+[project]
+name = "marathons-etl-project"
+version = "1.0.0"
+description = "Containerized ETL pipeline for marathon results (2000-2019)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas",
+    "sqlalchemy",
+    "mysql-connector-python",
+]

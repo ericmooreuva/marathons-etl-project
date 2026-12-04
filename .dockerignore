@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.git/
+.env
+.aws/
+*.pem
+output/
+evidence/
+notebooks/
+data_full/

@@ -1,0 +1,9 @@
+index,Name,Sex,Age,Gun Time,Place,Sex Place,Div Place,Sex1,Agegroup,Time,Country,data,Year,Marathon
+0,RUNNER A ,M,30,3:06:00,1,1,1,M,18-34,184.5,,,2019,Chicago
+1,RUNNER B ,M,30,,2,2,2,M,18-34,190.5,,,2010,Chicago
+2,RUNNER C ,M,30,,3,3,3,M,18-34,190.5,,,2019,Chicago
+3,RUNNER D ,F,0,,4,1,,F,,230.0,,,2019,NYC
+4,RUNNER A ,M,30,3:06:00,1,1,1,M,18-34,184.5,,,2019,Chicago
+5,Gerald ,M,,Waldera,(M38),3:55:13 1949 1556,830,MOpen,,231.8,St,"Paul, MN, USA",2019,Chicago
+6,RUNNER G ,F,25,,5,2,1,F,18-34,95.5,,,2019,NYC
+7,RUNNER H ,F,45,,6,1,1,F,45-49,239.0,,,2011,Chicago

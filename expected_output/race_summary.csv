@@ -1,0 +1,31 @@
+marathon,race_name,year,finishers,women_share,winning_minutes,median_minutes,bq_rate,bq_known_share
+California_International,California International Marathon,2001,7,0.286,179.033,197.383,0.667,0.857
+California_International,California International Marathon,2010,8,0.375,175.833,245.567,0.125,1.0
+California_International,California International Marathon,2019,8,0.5,177.667,236.025,0.375,1.0
+Chicago,Chicago Marathon,2001,8,0.375,204.583,256.325,0.0,1.0
+Chicago,Chicago Marathon,2010,8,0.625,146.667,311.708,0.125,1.0
+Chicago,Chicago Marathon,2019,8,0.375,176.3,270.467,,0.0
+Grandmas,Grandma's Marathon,2001,8,0.375,208.75,256.583,0.125,1.0
+Grandmas,Grandma's Marathon,2010,8,0.375,230.8,271.825,0.0,1.0
+Grandmas,Grandma's Marathon,2019,8,0.5,178.983,275.383,0.375,1.0
+Honolulu,Honolulu Marathon,2001,8,0.125,205.833,324.408,0.0,1.0
+Honolulu,Honolulu Marathon,2010,8,0.5,241.3,375.267,,0.0
+Honolulu,Honolulu Marathon,2019,8,0.375,174.717,383.942,,0.0
+Houston,Houston Marathon,2001,8,0.25,230.183,274.083,0.0,1.0
+Houston,Houston Marathon,2010,8,0.125,201.383,262.7,0.0,1.0
+Houston,Houston Marathon,2019,8,0.625,276.233,295.375,,0.0
+LA,Los Angeles Marathon,2001,8,0.25,249.15,320.125,0.0,1.0
+LA,Los Angeles Marathon,2010,8,0.25,228.067,313.317,0.0,0.75
+LA,Los Angeles Marathon,2019,8,0.625,210.683,291.2,0.0,1.0
+MarineCorps,Marine Corps Marathon,2001,8,0.25,266.467,297.383,0.0,1.0
+MarineCorps,Marine Corps Marathon,2010,8,0.25,215.167,287.992,0.0,1.0
+MarineCorps,Marine Corps Marathon,2019,8,0.375,179.217,286.217,,0.0
+NYC,New York City Marathon,2001,8,0.125,176.567,230.517,0.125,1.0
+NYC,New York City Marathon,2010,8,0.125,166.783,264.15,0.125,1.0
+NYC,New York City Marathon,2019,8,0.5,192.883,268.983,0.25,1.0
+Philadelphia,Philadelphia Marathon,2001,8,0.375,206.283,262.4,0.0,1.0
+Philadelphia,Philadelphia Marathon,2010,8,0.25,152.883,229.467,0.25,1.0
+Philadelphia,Philadelphia Marathon,2019,8,0.5,187.833,241.892,0.25,1.0
+Twin_Cities,Twin Cities Marathon,2001,8,0.625,200.25,272.442,0.125,1.0
+Twin_Cities,Twin Cities Marathon,2010,8,0.25,169.117,234.9,0.25,1.0
+Twin_Cities,Twin Cities Marathon,2019,8,0.75,220.483,250.933,0.125,1.0

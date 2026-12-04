@@ -1,0 +1,26 @@
+digraph G {
+  rankdir=LR; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#F4F6F8", color="#5B6770"];
+  edge [fontname="Helvetica", fontsize=9, color="#5B6770"];
+  src [label="Zenodo 6959864\nall_marathons_final.csv\n3.3M results, 354 MB", shape=cylinder, fillcolor="#E8F0FB"];
+  subgraph cluster_host { label="Host machine (laptop or EC2)"; style=rounded; color="#9AA5AE"; fontsize=12;
+    data [label="./data  (mounted :ro)\nmarathon_results.csv (244 rows)\nmarathons.csv (10 races)\nbq_standards.csv (66 rows)", shape=folder, fillcolor="#FFF7E0"];
+    out  [label="./output  (mounted)\nfinishers.csv, race_summary.csv,\npace_by_year_sex.csv, run_metrics.csv\npersists after exit", shape=folder, fillcolor="#E6F4EA"];
+    subgraph cluster_c { label="Docker container  marathons-etl-project:1.0.0  (python:3.13-slim, user app)"; style="dashed,rounded"; color="#1F6FEB"; fontsize=12;
+      ex [label="extract.py\nread 3 CSVs\ncheck required columns"];
+      tr [label="transform.py\nreject misaligned rows,\nimpossible times, duplicates\npace, gun time, start delay\nage groups (pd.cut)\njoin race details + BQ standard\nBQ flag, summaries"];
+      ld [label="load.py\nto_csv: 3 tables + run_metrics\nto_sql if DB vars set"];
+      pl [label="pipeline.py\nargparse, run metrics,\nelapsed time", fillcolor="#EDE7F6"];
+    }
+  }
+  db [label="MySQL (Class 04 RDS)\ntable marathon_finishers\ncredentials via -e DB*", shape=cylinder, fillcolor="#FDECEA"];
+  ghcr [label="ghcr.io/ericmooreuva/\nmarathons-etl-project:1.0.0", shape=box3d, fillcolor="#F4F6F8"];
+  src -> data [label="make_sample.py\n(one-time sample)", style=dashed];
+  data -> ex [label="CSV"];
+  ex -> tr [label="3 DataFrames"];
+  tr -> ld [label="3 DataFrames +\nrejected counts"];
+  ld -> out [label="CSV"];
+  pl -> ex [label="calls each stage", style=dotted];
+  pl -> ld [label="metrics row", style=dotted];
+  ld -> db [label="rows (SQLAlchemy)", style=dashed];
+  ghcr -> pl [label="docker pull / run\n(no build needed)", style=dotted];
+}
