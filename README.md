@@ -38,7 +38,7 @@ The test prints "All checks passed" and exits with nonzero result if any test fa
 No config is needed for sample. Optional MySQL loads from env variables. copy .env.example to .env, then source .env
 
 ## Output
-Results are in output/ on host and remain there after container exits. finishers.csv, race_summary.csv, pace_by_year_sex.csv, run_metrics.csv. An example of an expected result for sample data will be in expected_output/.
+Results are in output/ on host and remain there after container exits. finishers.csv, race_summary.csv, pace_by_year_sex.csv, run_metrics.csv. An example of an expected result for sample data is in expected_output/.
 
 ## Credits
 
